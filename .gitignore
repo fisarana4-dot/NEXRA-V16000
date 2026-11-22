@@ -24,3 +24,5 @@ infra/cdk/cdk.out/
 sqlmap/
 *.swp
 *.swo
+__pycache__/
+*.pyc

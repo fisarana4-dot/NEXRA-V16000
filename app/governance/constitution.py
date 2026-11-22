@@ -1,9 +1,3 @@
-"""NEXRA Constitution."""
-from __future__ import annotations
-import hashlib, json
-from dataclasses import dataclass, field
-
-CONSTITUTION_VERSION = "1.0.0"
 CONSTITUTION_SALT = "NEXRA-CONSTITUTION-V1:"
 
 @dataclass(frozen=True)
