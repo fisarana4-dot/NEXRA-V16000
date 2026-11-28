@@ -1,4 +1,4 @@
-NEXRA V16000
+[![NEXRA Tests](https://github.com/fisarana4-dot/NEXRA-V16000/actions/workflows/tests.yml/badge.svg)](https://github.com/fisarana4-dot/NEXRA-V16000/actions/workflows/tests.yml)NEXRA V16000
 
 **Enterprise Decision Intelligence Platform**  
 *Mathematics Decides. AI Explains. Humans Govern.*
