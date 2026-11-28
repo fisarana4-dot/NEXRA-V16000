@@ -33,3 +33,14 @@ cookies.txt
 !.env.example
 
 pytest_report.xml
+
+NEXRA
+Ollama
+*.tar.gz
+*.b64
+nexra_test_report.xml
+ppra_page.html
+base.txt
+core.txt
+min.txt
+safe.txt
