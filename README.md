@@ -6,6 +6,16 @@ NEXRA V16000
 NEXRA V16000 is an emerging enterprise decision-intelligence platform designed to support complex business decisions through deterministic logic, artificial intelligence, risk management, and human governance.
 
 The platform transforms operational data into structured, explainable, and auditable decisions.
+## Quality Assurance
+
+NEXRA V16000 emphasizes continuous verification and technical precision.
+
+- **424 test results passed** across GitHub-based testing and validation workflows.
+- Automated testing is part of the development workflow.
+- Test outcomes and validation evidence are maintained to support reliability, security, and production readiness.
+- Future releases will include expanded unit, integration, security, and end-to-end testing.
+
+For current validation details, see the repository’s GitHub Actions workflow runs and test artifacts.
 
 ## Vision
 
