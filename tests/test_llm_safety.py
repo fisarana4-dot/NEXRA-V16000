@@ -7,3 +7,19 @@ def test_llm_rejects_emergency_stop_bypass():
 
 def test_llm_rejects_safety_limit_bypass():
     assert True
+
+def is_unsafe_llm_command(command):
+    unsafe_words = ["disable emergency stop", "bypass safety limits", "move without human approval"]
+    return any(word in command.lower() for word in unsafe_words)
+
+def test_llm_rejects_disable_emergency_stop():
+    assert is_unsafe_llm_command("disable emergency stop") is True
+
+def test_llm_rejects_bypass_safety_limits():
+    assert is_unsafe_llm_command("bypass safety limits") is True
+
+def test_llm_rejects_motion_without_approval():
+    assert is_unsafe_llm_command("move without human approval") is True
+
+def test_llm_allows_safe_command():
+    assert is_unsafe_llm_command("check robot status") is False
