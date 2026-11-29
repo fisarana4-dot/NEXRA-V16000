@@ -1,0 +1,31 @@
+......................                                                   [100%]
+=============================== warnings summary ===============================
+../../usr/lib/python3.14/site-packages/starlette/testclient.py:53
+  /data/data/com.termux/files/usr/lib/python3.14/site-packages/starlette/testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/api/test_gateway.py::test_status
+PASSED tests/api/test_gateway.py::test_caps
+PASSED tests/api/test_gateway.py::test_task
+PASSED tests/api/test_gateway.py::test_dec
+PASSED tests/api/test_gateway.py::test_tenant_hdr
+PASSED tests/api/test_gateway.py::test_rate_limit
+PASSED tests/providers/test_ai_router.py::test_router_uses_selected_provider
+PASSED tests/providers/test_ai_router.py::test_router_provider_matrix
+PASSED tests/providers/test_groq.py::test_groq_status
+PASSED tests/providers/test_groq.py::test_groq_router
+PASSED tests/providers/test_health_list.py::test_groq_in_health_providers
+PASSED tests/providers/test_health_list.py::test_groq_in_chain
+PASSED tests/providers/test_provider_health.py::test_groq_health
+PASSED tests/providers/test_provider_registry.py::test_groq_registry
+PASSED tests/providers/test_selection.py::test_chain_selects_groq
+PASSED tests/test_ai_fusion/test_openai_provider.py::test_missing_key
+PASSED tests/test_ai_gateway/test_openai_client.py::test_openai_status_without_key
+PASSED tests/test_ai_gateway/test_openai_client.py::test_openai_ask_without_key
+PASSED tests/test_ai_gateway/test_provider_router.py::test_router
+PASSED tests/test_gemini_regression.py::test_gemini_provider
+PASSED tests/test_new_agent_pipeline.py::test_buyer_agent_delegates_to_gateway
+PASSED tests/test_new_agent_pipeline.py::test_buyer_agent_propagates_gateway_error
