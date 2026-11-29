@@ -56,3 +56,8 @@ def test_high_risk_tool_runs_with_approval():
     h=AgentHarness()
     r=h.execute_tool("move",{"move"},lambda:"moved",approval=h.approvals.issue("move","operator-1"))
     assert r.status=="COMPLETED" and r.output=="moved"
+def test_approval_is_tool_and_actor_bound():
+    h=AgentHarness()
+    t=h.approvals.issue("move","operator-1")
+    r=h.execute_tool("delete",{"delete"},lambda:"x",approval=t,actor="operator-1")
+    assert r.status=="HUMAN_APPROVAL"
