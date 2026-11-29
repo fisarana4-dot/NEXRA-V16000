@@ -54,5 +54,5 @@ def test_high_risk_tool_blocked_without_approval():
     assert r.status=="HUMAN_APPROVAL"
 def test_high_risk_tool_runs_with_approval():
     h=AgentHarness()
-    r=h.execute_tool("move",{"move"},lambda:"moved",approval="human-approved")
+    r=h.execute_tool("move",{"move"},lambda:"moved",approval=h.approvals.issue("move","operator-1"))
     assert r.status=="COMPLETED" and r.output=="moved"
