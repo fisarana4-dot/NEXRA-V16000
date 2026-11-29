@@ -48,3 +48,11 @@ def test_rag_returns_traceable_context(tmp_path,monkeypatch):
     c.commit()
     r=retrieve_context("GOLD",2)
     assert "SOURCE=TRADINGVIEW" in r and "DOMAIN=GOLD" in r
+def test_high_risk_tool_blocked_without_approval():
+    h=AgentHarness()
+    r=h.execute_tool("move",{"move"},lambda:"moved")
+    assert r.status=="HUMAN_APPROVAL"
+def test_high_risk_tool_runs_with_approval():
+    h=AgentHarness()
+    r=h.execute_tool("move",{"move"},lambda:"moved",approval="human-approved")
+    assert r.status=="COMPLETED" and r.output=="moved"
