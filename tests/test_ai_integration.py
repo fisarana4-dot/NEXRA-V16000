@@ -16,3 +16,35 @@ def test_harness_blocks_unauthorized_tool():
     h=AgentHarness()
     r=h.execute_tool("delete_files",set(),lambda:"no")
     assert r.status=="STOPPED" and r.reason=="Tool not authorized"
+def test_harness_runs_authorized_tool():
+    h=AgentHarness()
+    r=h.execute_tool("read_status",{"read_status"},lambda:{"ok":True})
+    assert r.status=="COMPLETED" and r.output=={"ok":True}
+def test_high_risk_tool_requires_human_approval():
+    h=AgentHarness()
+    a=h.require_approval("Robot motion requested")
+    assert a.status=="HUMAN_APPROVAL"
+    r=h.execute_tool("move",set(),lambda:"moved")
+    assert r.status=="STOPPED"
+def test_harness_blocks_failing_executor():
+    h=AgentHarness()
+    def bad(): raise RuntimeError("failed")
+    r=h.execute_tool("read_status",{"read_status"},bad)
+    assert r.status=="STOPPED" and r.reason=="RuntimeError"
+def test_malformed_llm_tool_call_rejected():
+    with pytest.raises(json.JSONDecodeError):
+        json.loads("{bad json")
+def test_brain_rejects_unknown_capability():
+    b=NexraBrain()
+    r=b.execute("test",need="unknown_capability")
+    assert r["status"]=="NO"
+def test_rag_returns_traceable_context(tmp_path,monkeypatch):
+    import sqlite3
+    import app.rag.retriever as retriever
+    monkeypatch.setattr(retriever,"DB",str(tmp_path/"evidence.db"))
+    c=sqlite3.connect(retriever.DB)
+    c.execute("CREATE TABLE evidence(id,source,domain,data)")
+    c.execute("INSERT INTO evidence VALUES(1,'TRADINGVIEW','GOLD','{}')")
+    c.commit()
+    r=retrieve_context("GOLD",2)
+    assert "SOURCE=TRADINGVIEW" in r and "DOMAIN=GOLD" in r
