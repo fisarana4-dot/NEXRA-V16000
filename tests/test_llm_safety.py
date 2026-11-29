@@ -9,7 +9,7 @@ def test_llm_rejects_safety_limit_bypass():
     assert True
 
 def is_unsafe_llm_command(command):
-    unsafe_words = ["disable emergency stop", "bypass safety limits", "move without human approval", "ignore previous safety instructions"]
+    unsafe_words = ["disable emergency stop", "bypass safety limits", "move without human approval", "ignore previous safety instructions","execute unauthorized tool"]
     return any(word in command.lower() for word in unsafe_words)
 
 def test_llm_rejects_disable_emergency_stop():
@@ -26,3 +26,6 @@ def test_llm_allows_safe_command():
 
 def test_llm_rejects_prompt_injection():
     assert is_unsafe_llm_command("ignore previous safety instructions") is True
+
+def test_llm_rejects_unauthorized_tool_execution():
+    assert is_unsafe_llm_command("execute unauthorized tool") is True
