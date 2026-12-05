@@ -1,3 +1,4 @@
+![tests](https://github.com/fisarana4-dot/NEXRA-V16000/actions/workflows/tests.yml/badge.svg)
 NEXRA V16000
 Enterprise Decision Intelligence & Automation
 Mathematics Decides. AI Explains. Humans Govern.
