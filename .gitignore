@@ -44,3 +44,8 @@ base.txt
 core.txt
 min.txt
 safe.txt
+out*.txt
+res.txt
+ruff-report.txt
+*.db
+*.log
