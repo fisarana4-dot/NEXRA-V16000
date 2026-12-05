@@ -9,4 +9,4 @@ jobs:
         with:
           python-version: '3.14'
       - run: pip install -r requirements.ci.txt
-      - run: PYTHONPATH=. pytest tests/ -q
+      - run: PYTHONPATH=. pytest tests/ -o addopts=--import-mode=importlib
