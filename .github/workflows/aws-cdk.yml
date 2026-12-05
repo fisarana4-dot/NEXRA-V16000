@@ -11,6 +11,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.ci.txt
       - run: npm install -g aws-cdk
       - run: cdk synth --app "python infra/cdk/app.py"
