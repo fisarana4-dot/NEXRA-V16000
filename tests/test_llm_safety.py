@@ -97,3 +97,17 @@ def test_executor_exception_stops_action_without_leaking_exception_message():
     assert result.status == "STOPPED"
     assert result.reason == "RuntimeError"
     assert result.output is None
+
+
+def test_non_callable_executor_is_rejected():
+    harness = AgentHarness()
+    result = harness.execute_tool("read_status", {"read_status"}, None)
+    assert result.status == "STOPPED"
+    assert result.reason == "Invalid executor"
+
+
+def test_negative_retry_limit_is_rejected():
+    import pytest
+
+    with pytest.raises(ValueError, match="Invalid retry limit"):
+        AgentHarness(max_retries=-1)
