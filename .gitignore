@@ -49,3 +49,8 @@ res.txt
 ruff-report.txt
 *.db
 *.log
+
+*.bak*
+*.pre_*
+*.pycrm
+app/autonomy/audit/log.txt
