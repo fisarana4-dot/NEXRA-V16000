@@ -47,6 +47,6 @@ def test_validator_rejects_missing_or_wrongly_typed_required_fields(field, value
     assert validate(Evidence(**values)) is False
 
 
-def test_validator_rejects_empty_data_mapping():
+def test_validator_accepts_empty_data_mapping():
     evidence = Evidence("registry", "buyer", {}, "2026-12-06")
     assert validate(evidence) is True
