@@ -14,8 +14,8 @@ def save_snapshot(e, base_dir="snapshots"):
         f.write(raw)
         f.flush()
         os.fsync(f.fileno())
-    with open(hash_path, "wb", encoding="utf-8") as f:
-        f.write(h)
+    with open(hash_path, "w", encoding="utf-8") as f:
+        f.write(hashlib.sha256(raw).hexdigest())
         f.flush()
         os.fsync(f.fileno())
     return {"status": "SAVED", "hash": h, "snapshot": json_path, "hash_file": hash_path}
