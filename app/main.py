@@ -23,3 +23,6 @@ app.include_router(tradingview.router)
 app.include_router(gateway.router)
 from app.saas.middleware.tenant import SaaSContextMiddleware
 app.add_middleware(SaaSContextMiddleware)
+
+from app.api import search
+app.include_router(search.router)
