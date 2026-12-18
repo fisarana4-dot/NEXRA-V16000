@@ -1,0 +1,19 @@
+[
+  {
+    "id": "NEX-001",
+    "title": "Daily Planner",
+    "category": "Planner"
+  },
+  {
+    "id": "NEX-e71682b8",
+    "title": "Business Planner",
+    "category": "Planner",
+    "status": "draft"
+  },
+  {
+    "id": "NEX-ceebf90c",
+    "title": "Test",
+    "category": "Planner",
+    "status": "draft"
+  }
+]
