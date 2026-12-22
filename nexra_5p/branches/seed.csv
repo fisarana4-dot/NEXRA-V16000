@@ -1,0 +1,3 @@
+id,domain,region,rule,source_date
+tax_1,tax_fbr,pk,Check FBR slabs,2026-12-22
+cus_1,customs,global,Match HS and CIF,2026-12-22

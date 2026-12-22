@@ -1,0 +1,64 @@
+"""40-second vertical short film (1080x1920): "Same Monday. Different week."
+Chaos of sticky notes -> a planner brings calm -> product end card.
+
+Run:  python film.py          -> film_40s.mp4 (uses al
+Run:  python film.py          -> film_40s.mp4 (uses all CPU cores, takes a few minutes)
+      python film.py sheet    -> _sheet.png, a quick preview of key moments
+Needs in the same folder: dance.py a 
+dance.py and pro_ad.py (plus pillow, numpy, ffmpeg).
+"""
+import os, sys, math, subprocess, wave
+from multiprocessing import Pool
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, Image
+Needs in the same folder: dance.py and pro_ad.py (plus pillow, numpy, ffmpeg).
+"""
+import os, sys, math, subprocess, wave
+from multiprocessing import Pool
+import numpy as np
+
+
+Needs in the same folder: dance.py and pro_ad.py (plus pillow, numpy, ffmpeg).
+"""
+import os, sys, math, subprocess, wave
+from multiprocessing import Pool
+import numpy as np
+from PIL import Image, Ima
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import dance
+import pro_ad as P
+
+# ============================ EDIT THESE ============================
+PRODUCT_NAME = "Digit
+PRICE = "Only $7.99"                       # placeholder price
+BENEFITS = ["Weekly, daily, monthly pages", "Habit tracker included",
+            "Print or use on a tablet", "Instant download"]
+CTA = "
+W, H, FPS, DUR = 1080, 1920, 30, 40.0
+BEAT = 0.6                        # 100 BPM; the mascot loop is two beats
+DROP, CAR, CALM, END = 10.2, 16.2, 25.8, 33.0
+OUT = os.path.join(HERE, "film_40s.mp4")
+D
+def sm(x):
+    x = min(max(x, 0.0), 1.0)
+    return x * x * (3 - 2 * x)
+
+
+def lerpc(a, b, t):
+    return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
+
+
+def lerpc(a, b, t):
+    return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
+
+
+
+def fa(t, t0, t1, fi=0.25, fo=0.25):
+    return float(np.clip((t - t0) / fi, 0, 1) * np.clip((t1 - t) / fo, 0, 1))
+
+
+------------------------------------------------------------------ assets
+rng = np.random.default_rng(21)
+NCOL = [(255, 226, 92), (255, 166, 196), (150, 232, 214), (255, 190, 110), (190, 170, 255)]
+WO
