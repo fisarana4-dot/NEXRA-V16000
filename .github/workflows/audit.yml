@@ -7,4 +7,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: sha256sum -c --ignore-missing data/render_jobs/manifest_p2.sha256 data/render_jobs/phases.log.sha256
       - uses: actions/setup-python@v5
-      - run: pytest -q tests/test_cloudflare_provider.py
+      - run: pip install -q pytest && pytest -q tests/test_cloudflare_provider.py
