@@ -1,0 +1,9 @@
+[P2] tone -> sha256sum data/render_jobs/cards_reel_p2.mp4 > data/render_jobs/manifest_p2.sha256
+PASS: P2/tone
+[P3] status -> git status -s
+PASS: P3/status
+[P4] audit -> sha256sum -c data/render_jobs/manifest.sha256
+PASS: P4/audit
+[P2] pytest -> pytest -q tests/test_cloudflare_provider.py
+PASS: P2/pytest
+RUN_UTC=2026-12-22T15:29:32Z

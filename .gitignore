@@ -59,3 +59,4 @@ data/*.csv
 data/*.txt
 data/render_jobs/*.mp4
 data/render_jobs/*.png
+!data/render_jobs/phases.log
