@@ -1,0 +1,5 @@
+stage,name,gate
+P1,Render,manifest
+P2,Tone,pytest
+P3,Git,clean_tree
+P4,Audit,ci_pass

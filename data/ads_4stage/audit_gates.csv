@@ -1,0 +1,5 @@
+stage,check,required
+P1,sha256sum,true
+P2,pytest_cf,true
+P3,no_gitlinks,true
+P4,audit_yml,true
