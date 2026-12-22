@@ -86,3 +86,13 @@ def test_integrity_chain_detects_tampering_and_malformed_records():
 def test_integrity_chain_rejects_noncanonical_json_values():
     with pytest.raises(ValueError):
         chain_hash({"not_finite": float("nan")})
+
+def test_approval_gate_rejects_non_string_approver_and_naive_timestamps():
+    with pytest.raises(PermissionError):
+        require_approval(approval(approver_id=123), requester_id="u1",
+                         action="deploy", resource_id="service-a")
+    with pytest.raises(PermissionError):
+        require_approval(
+            approval(approved_at=datetime(2026, 1, 1)),
+            requester_id="u1", action="deploy", resource_id="service-a",
+        )
