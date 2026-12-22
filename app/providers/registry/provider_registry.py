@@ -5,3 +5,5 @@ class ProviderRegistry:
 ProviderRegistry.providers=["gemini","copilot","perplexity","claude","deepseek","grok","groq","meta","openai","azure"]
 provider_registry = ProviderRegistry()
 ProviderRegistry.capabilities={"gemini":"reasoning","copilot":"coding","perplexity":"research","deepseek":"coding","grok":"research","groq":"general","meta":"general","openai":"architecture","claude":"audit","azure":"general"}
+ProviderRegistry.providers.append("cloudflare")
+ProviderRegistry.capabilities["cloudflare"]="general"
