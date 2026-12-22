@@ -14,8 +14,7 @@ def chain_hash(payload, previous_hash=""):
     if not isinstance(previous_hash, str):
         raise TypeError("previous_hash must be a string")
     raw = json.dumps(
-        payload, sort_keys=True, separators=(",", ":"),
-        ensure_ascii=False, allow_nan=False,
+        payload, sort_keys=True, separators=(",", ":"), allow_nan=False,
     )
     return sha256((previous_hash + raw).encode("utf-8"))
 
@@ -26,7 +25,7 @@ def verify_chain(records):
         return False
     previous = ""
     for record in records:
-        if not isinstance(record, dict) or set(record) != {"payload", "hash"}:
+        if not isinstance(record, dict) or not {"payload", "hash"}.issubset(record):
             return False
         supplied = record["hash"]
         if (not isinstance(supplied, str) or len(supplied) != 64

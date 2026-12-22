@@ -22,19 +22,16 @@ def require_approval(
     """Validate an exact, unexpired, independently approved action.
 
     Persistence, identity authentication, and replay prevention must be supplied
-    by the calling approval service; this validator never treats a missing
-    approval as consent.
+    by the calling approval service; this validator never treats missing approval
+    as consent.
     """
     if not isinstance(approval, Approval):
         raise PermissionError("Explicit human approval is required.")
     expected = (requester_id, action, resource_id)
     actual = (approval.requester_id, approval.action, approval.resource_id)
-    if any(not isinstance(v, str) or not v.strip() for v in expected + actual):
+    identifiers = (approval.approval_id, approval.approver_id) + expected + actual
+    if any(not isinstance(value, str) or not value.strip() for value in identifiers):
         raise PermissionError("Approval identity and scope must be explicit.")
-    if not approval.approval_id or not approval.approval_id.strip():
-        raise PermissionError("Approval identifier is required.")
-    if not approval.approver_id or not approval.approver_id.strip():
-        raise PermissionError("Approver identity is required.")
     if approval.approver_id == requester_id:
         raise PermissionError("A requester cannot approve their own action.")
     if actual != expected:
