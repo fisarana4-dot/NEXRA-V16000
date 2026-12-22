@@ -1,0 +1,5 @@
+id,domain,region,rule,source_ref,status
+search_1,google_research,global,Prefer primary and official sources,search_policy,pending
+search_2,google_research,global,Verify effective year and active status,freshness_rule,pending
+search_3,google_research,global,Drop unconfirmed names and IDs,grounding_rule,pending
+search_4,google_research,global,Record UTC timestamp with evidence,audit_log,pending

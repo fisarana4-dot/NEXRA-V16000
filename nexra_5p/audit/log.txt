@@ -1,0 +1,35 @@
+2026-12-22T17:43:04Z compliance_rules cd8cf9ac6a78
+cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca  branches/compliance/rules.csv
+4f0421c08baa5b0b571ffce95c2c8afd78751ee33a23312d3bd3f53c427d13f9  branches/compliance/rules.csv
+4f0421c08baa5b0b571ffce95c2c8afd78751ee33a23312d3bd3f53c427d13f9  branches/compliance/rules.csv
+cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca  branches/compliance/rules.csv
+2026-12-22T22:18:13Z | SYNCED | agentic_ai_rules.csv | sha256:016caebdeadfb241940decae9bc5d05a3d3714a928af0d953cff099132326c53
+2026-12-22T22:18:13Z | SYNCED | compliance_rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:18:13Z | SYNCED | google_research_rules.csv | sha256:218c2dbdca50bdaea9d7c307ada3e0cf1bdec4ab341f3f3b0dd3e9a57baaccd8
+2026-12-22T22:18:13Z | SYNCED | rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:18:13Z | SYNCED | trade_ops_rules.csv | sha256:7a5b2663cfd2b87986d494765b332ca4919b15d46d84285964bd6d8668522024
+2026-12-22T22:19:43Z | SYNCED | agentic_ai_rules.csv | sha256:016caebdeadfb241940decae9bc5d05a3d3714a928af0d953cff099132326c53
+2026-12-22T22:19:43Z | SYNCED | compliance_rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:19:43Z | SYNCED | google_research_rules.csv | sha256:218c2dbdca50bdaea9d7c307ada3e0cf1bdec4ab341f3f3b0dd3e9a57baaccd8
+2026-12-22T22:19:43Z | SYNCED | rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:19:43Z | SYNCED | trade_ops_rules.csv | sha256:7a5b2663cfd2b87986d494765b332ca4919b15d46d84285964bd6d8668522024
+2026-12-22T22:28:57Z | SYNCED | agentic_ai_rules.csv | sha256:016caebdeadfb241940decae9bc5d05a3d3714a928af0d953cff099132326c53
+2026-12-22T22:28:57Z | SYNCED | compliance_rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:28:57Z | SYNCED | google_research_rules.csv | sha256:218c2dbdca50bdaea9d7c307ada3e0cf1bdec4ab341f3f3b0dd3e9a57baaccd8
+2026-12-22T22:28:57Z | SYNCED | rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:28:57Z | SYNCED | trade_ops_rules.csv | sha256:7a5b2663cfd2b87986d494765b332ca4919b15d46d84285964bd6d8668522024
+2026-12-22T22:29:23Z | SYNCED | agentic_ai_rules.csv | sha256:016caebdeadfb241940decae9bc5d05a3d3714a928af0d953cff099132326c53
+2026-12-22T22:29:23Z | SYNCED | compliance_rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:29:23Z | SYNCED | google_research_rules.csv | sha256:218c2dbdca50bdaea9d7c307ada3e0cf1bdec4ab341f3f3b0dd3e9a57baaccd8
+2026-12-22T22:29:23Z | SYNCED | rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:29:23Z | SYNCED | trade_ops_rules.csv | sha256:7a5b2663cfd2b87986d494765b332ca4919b15d46d84285964bd6d8668522024
+2026-12-22T22:34:30Z | SYNCED | agentic_ai_rules.csv | sha256:016caebdeadfb241940decae9bc5d05a3d3714a928af0d953cff099132326c53
+2026-12-22T22:34:30Z | SYNCED | compliance_rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:34:30Z | SYNCED | google_research_rules.csv | sha256:218c2dbdca50bdaea9d7c307ada3e0cf1bdec4ab341f3f3b0dd3e9a57baaccd8
+2026-12-22T22:34:30Z | SYNCED | rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:34:30Z | SYNCED | trade_ops_rules.csv | sha256:7a5b2663cfd2b87986d494765b332ca4919b15d46d84285964bd6d8668522024
+2026-12-22T22:38:52Z | SYNCED | agentic_ai_rules.csv | sha256:016caebdeadfb241940decae9bc5d05a3d3714a928af0d953cff099132326c53
+2026-12-22T22:38:52Z | SYNCED | compliance_rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:38:52Z | SYNCED | google_research_rules.csv | sha256:218c2dbdca50bdaea9d7c307ada3e0cf1bdec4ab341f3f3b0dd3e9a57baaccd8
+2026-12-22T22:38:52Z | SYNCED | rules.csv | sha256:cd8cf9ac6a78ab4e53eccc3437ece338a63bea5fea17cfc98ea41e69c847e5ca
+2026-12-22T22:38:52Z | SYNCED | trade_ops_rules.csv | sha256:7a5b2663cfd2b87986d494765b332ca4919b15d46d84285964bd6d8668522024

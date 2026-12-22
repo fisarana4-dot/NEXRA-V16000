@@ -1,0 +1,5 @@
+id,domain,region,rule,source_ref,status
+trade_1,trade_ops,pk,Verify NTN and export registration,fbr_ops,pending
+trade_2,trade_ops,pk,Match HS code to commodity spec,port_ops,pending
+trade_3,trade_ops,global,Validate buyer domain and MX record,lead_verifier,pending
+trade_4,trade_ops,ae,Confirm import permit before dispatch,duniya_traders,pending

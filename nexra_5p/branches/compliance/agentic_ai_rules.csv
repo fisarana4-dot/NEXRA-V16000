@@ -1,0 +1,5 @@
+id,domain,region,rule,source_ref,status
+ai_gate_1,agentic_ai,global,Require human approval for high-risk actions,governance_spec,pending
+ai_gate_2,agentic_ai,global,Block claims without machine evidence,evidence_policy,pending
+ai_gate_3,agentic_ai,global,Fail closed on schema or hash mismatch,audit_contract,pending
+ai_gate_4,agentic_ai,global,Enforce deterministic router fallback,provider_layer,pending
