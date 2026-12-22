@@ -1,0 +1,8 @@
+name: Audit
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sha256sum -c --ignore-missing data/render_jobs/manifest_p2.sha256 data/render_jobs/phases.log.sha256
