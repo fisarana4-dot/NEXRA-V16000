@@ -54,3 +54,8 @@ ruff-report.txt
 *.pre_*
 *.pycrm
 app/autonomy/audit/log.txt
+digital_product_studio/*.mp4
+data/*.csv
+data/*.txt
+data/render_jobs/*.mp4
+data/render_jobs/*.png
