@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "copy": "Duniya Traders: Verified buyers",
+    "hash": "3bf3d78f52ca",
+    "engine": "remote_3d"
+  },
+  {
+    "id": 2,
+    "copy": "Duniya Traders: Zero-fluff audit",
+    "hash": "a36907d69271",
+    "engine": "remote_3d"
+  },
+  {
+    "id": 3,
+    "copy": "NEXRA: Verified buyers",
+    "hash": "f7b3705e6ad1",
+    "engine": "remote_3d"
+  },
+  {
+    "id": 4,
+    "copy": "NEXRA: Zero-fluff audit",
+    "hash": "70185fbb12b2",
+    "engine": "remote_3d"
+  }
+]
