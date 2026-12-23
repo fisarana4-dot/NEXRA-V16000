@@ -60,3 +60,8 @@ data/*.txt
 data/render_jobs/*.mp4
 data/render_jobs/*.png
 !data/render_jobs/phases.log
+
+*.mp4
+*.m4a
+*.jpg
+list.t
