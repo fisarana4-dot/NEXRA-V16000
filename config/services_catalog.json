@@ -1,0 +1,13 @@
+{"target_leads":5000,
+"batch_size":50,"services":[
+"b2b_lead_generation",
+"accounting_bookkeeping",
+"audit_forensics",
+"tax_compliance_prep",
+"advertising_strategy",
+"performance_marketing",
+"seo_content","pitch_collateral",
+"data_enrichment","qa_automation",
+"api_prototyping","workflow_automation",
+"cyber_hygiene","risk_governance",
+"market_research_notes"]}
