@@ -10,3 +10,5 @@ router = APIRouter()
 router.include_router(decision.router)
 router.include_router(tradingview.router)
 router.include_router(gold_dashboard.router)
+from app.api.v1.endpoints import gemini_ai
+router.include_router(gemini_ai.router, tags=['Gemini AI'])
