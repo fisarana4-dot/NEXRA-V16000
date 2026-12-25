@@ -65,3 +65,8 @@ data/render_jobs/*.png
 *.m4a
 *.jpg
 list.t
+ad.srt
+v.mp3
+ad1/
+anchors/
+seg/
