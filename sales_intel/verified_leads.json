@@ -1,0 +1,18 @@
+[
+  {
+    "email": "buyer@rice-importers.com",
+    "hash": "6f7f291baabcab3d4eb466e9d52dca9a11b9e4fdd7aa039746da1ae0a3216f6f"
+  },
+  {
+    "email": "second@example.com",
+    "hash": "dbdf5aabbdac1d3c08798cd145fc3a618a0842278133b52cc65897ef14a524ff"
+  },
+  {
+    "email": "third@example.com",
+    "hash": "5ea95101b32412e4b2301f6cab9157674bbc10f3a48f2ba85ae151e6b3a79fea"
+  },
+  {
+    "email": "fourth@example.com",
+    "hash": "a97b11151970f0e5aa221a87b052d0721fe3bef686c87e2872abf26ed5cde8c8"
+  }
+]

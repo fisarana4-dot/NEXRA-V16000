@@ -1,0 +1,2 @@
+tail -n +2 "$f" | while IFS=, read c e s sec; do sqlite3 nexra_v16000.db "INSERT OR IGNORE INTO leads VALUES (NULL,\"$c\",\"$e\",$s,\"pending\",\"$sec\");"; done
+tail -n +2 "$f" | while IFS=, read c e s sec; do sqlite3 nexra_v16000.db "INSERT OR IGNORE INTO leads VALUES (NULL,\"$c\",\"$e\",$s,\"pending\",\"$sec\");"; done
