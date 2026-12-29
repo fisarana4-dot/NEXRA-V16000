@@ -1,0 +1,2 @@
+# Architecture Note
+Deterministic + Auditable
