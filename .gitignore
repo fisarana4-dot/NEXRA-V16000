@@ -72,3 +72,10 @@ anchors/
 seg/
 archive/
 out/
+keys.json
+*.sha256
+auth_events.jsonl
+
+cache/
+data/outreach/
+audit/*.jsonl
