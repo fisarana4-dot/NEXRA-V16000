@@ -81,3 +81,5 @@ data/outreach/
 audit/*.jsonl
 client_kit/proof/*.zip
 client_kit/demo/*.tmp
+out/nx.pkl
+*.bak
