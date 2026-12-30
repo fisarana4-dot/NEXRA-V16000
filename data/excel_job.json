@@ -1,0 +1,1 @@
+{"input_files":["data/READY.csv","data/REVIEW.csv","data/QUARANTINE.csv"],"output_xlsx":"out/nexra_export_report.xlsx","group_by":["Country","Service"]}
