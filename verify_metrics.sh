@@ -14,3 +14,4 @@ run() { PYTHONDONTWRITEBYTECODE=1 python -m pytest -q -p no:cacheprovider "$T"; 
   echo "mutant_exit=$bad"; sha256sum "$F"
   if [ "$ok" -eq 0 ] && [ "$bad" -eq 1 ]; then echo VERDICT=PASS; else echo VERDICT=FAIL; fi
 } 2>&1 | tee metrics_evidence.log
+grep -qx 'VERDICT=PASS' metrics_evidence.log
