@@ -21,9 +21,9 @@ _URL_RE = re.compile(r"https?://[^\s<>\"']+", re.I)
 _PK = re.compile(r"\b(pakistan|pakistani|\bpk\b)\b", re.I)
 _WORLD = re.compile(r"\b(worldwide|anywhere|global|work from anywhere|any country)\b", re.I)
 _EXCLUDE_PK = re.compile(
-    r"(not|cannot|can't|unable to|ineligible for|excluding|except)\\s+"
-    r"(applicants?\\s+from\\s+)?(pakistan|pakistani)|"
-    r"(only|must be located in|must reside in)\\s+(the\\s+)?"
+    r"(not|cannot|can't|unable to|ineligible for|excluding|except)\s+"
+    r"(applicants?\s+from\s+)?(pakistan|pakistani)|"
+    r"(only|must be located in|must reside in)\s+(the\s+)?"
     r"(us|usa|united states|uk|united kingdom|canada|europe|australia)\\b",
     re.I,
 )
@@ -61,13 +61,13 @@ def pakistan_eligibility(location="", description=""):
 
 def _normalise(source, title, company="", location="", description="",
                job_url="", application_url="", published=""):
-    title = re.sub(r"\\s+", " ", str(title or "")).strip()
+    title = re.sub(r"\s+", " ", str(title or "")).strip()
     if not title:
         return None
     job_url = _valid_url(job_url)
     application_url = _valid_url(application_url)
     description = re.sub(r"<[^>]+>", " ", str(description or ""))
-    description = re.sub(r"\\s+", " ", description).strip()
+    description = re.sub(r"\s+", " ", description).strip()
     fingerprint = "|".join((source.lower(), title.lower(), str(company).lower(), job_url.lower()))
     return {
         "id": hashlib.sha256(fingerprint.encode("utf-8")).hexdigest()[:16],
