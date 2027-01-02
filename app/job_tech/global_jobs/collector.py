@@ -23,8 +23,8 @@ _WORLD = re.compile(r"\b(worldwide|anywhere|global|work from anywhere|any countr
 _EXCLUDE_PK = re.compile(
     r"(not|cannot|can't|unable to|ineligible for|excluding|except)\s+"
     r"(applicants?\s+from\s+)?(pakistan|pakistani)|"
-    r"(only|must be located in|must reside in)\s+(the\s+)?"
-    r"(us|usa|united states|uk|united kingdom|canada|europe|australia)\\b",
+    r"(only|must be located in|must reside in|live in|authorized to work in)\s+(the\s+)?"
+    r"(us|usa|united states|uk|united kingdom|canada|europe|australia)\b",
     re.I,
 )
 
@@ -123,8 +123,14 @@ def _remoteok(session):
 
 
 def _reddit(session, key):
+    from . import reddit_cache as rc
+    c=rc.get_cached(key)
+    if c is not None: return c
     response = session.get(SOURCES[key], headers=HEADERS, timeout=TIMEOUT)
-    response.raise_for_status()
+    try:
+            response.raise_for_status()
+    except Exception as e:
+        r=getattr(e,"response",None)
     feed = feedparser.parse(response.text)
     jobs = []
     for entry in getattr(feed, "entries", []):
@@ -138,6 +144,7 @@ def _reddit(session, key):
         )
         if job:
             jobs.append(job)
+    rc.set_cached(key,jobs)
     return jobs
 
 

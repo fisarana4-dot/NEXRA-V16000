@@ -27,3 +27,5 @@ def create_decision(data:DecisionRequest):
         "risk_category":data.risk_category,
         "confidence":data.confidence
     }
+from app.api.v1.endpoints.radar_ui import router as radar_ui_router
+app.include_router(radar_ui_router)
